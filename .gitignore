@@ -28,3 +28,5 @@ report/build/
 __pycache__/
 .venv/
 
+.serena/
+.agents/memory/local/

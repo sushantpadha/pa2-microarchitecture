@@ -1,0 +1,1 @@
+- [Local notes](local/MEMORY.md) — private, gitignored
